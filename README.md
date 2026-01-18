@@ -60,5 +60,3 @@ This project is open source and available under the [MIT License](LICENSE).
 Contributions, issues, and feature requests are welcome!
 
 ---
-
-Made with ❤️ by [Your Name]

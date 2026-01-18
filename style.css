@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+nav{
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav .logo{
+    font-weight: 700;
+    font-size: 1.4rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    color: #444;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+.container{
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.container form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+form label{
+    font-size: 16px;
+    font-weight: 600;
+    color: #444;
+    margin-top: 10px;
+}
+
+form input[type="number"], select{
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+form input[type="number"]:focus, select:focus{
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+    background: white;
+}
+
+.btn{
+    width: 100%;
+    margin-top: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 16px 30px;
+    cursor: pointer;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.btn:active{
+    transform: translateY(0);
+}
+
+.container2{
+    margin-top: 35px;
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container2 h2{
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+thead{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+thead th{
+    color: white;
+    padding: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+tbody tr{
+    transition: all 0.3s ease;
+}
+
+tbody tr:nth-child(even){
+    background: #f8f9ff;
+}
+
+tbody tr:hover{
+    background: #eef1ff;
+}
+
+tbody td{
+    padding: 14px 16px;
+    text-align: center;
+    color: #444;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+@media (max-width:600px) {
+    nav{
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+    
+    nav ul{
+        gap: 15px;
+    }
+    
+    .container{
+        margin: 20px 15px;
+        padding: 25px;
+    }
+    
+    .container h1{
+        font-size: 1.4rem;
+    }
+    
+    .container2 h2{
+        font-size: 0.95rem;
+    }
+    
+    thead th, tbody td{
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
